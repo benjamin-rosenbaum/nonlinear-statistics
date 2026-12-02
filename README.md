@@ -6,7 +6,7 @@ General knowledge of statistical modeling is needed (ANOVA, linear regression, g
 
 ### Materials
 
-* [Slides [html]](https://benjamin-rosenbaum.github.io/nonlinear-statistics/Slides.html)
+* [Slides [html]](https://benjamin-rosenbaum.github.io/nonlinear-statistics/Slides.html) / [Slides [pdf]](https://benjamin-rosenbaum.github.io/nonlinear-statistics/Slides.pdf)
 * [Code [R]](https://benjamin-rosenbaum.github.io/nonlinear-statistics/Nonlinear_stats.R) 
 
 
