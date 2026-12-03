@@ -169,7 +169,7 @@ $\text{Feeding} = \frac{\textcolor{#d62728}{\boldsymbol{F_\max}}\cdot N}{\textco
 
 $F_\max=F_\max(\operatorname{PredSize})$
 
-$N_\operatorname{half}=N_\operatorname{half}(\operatorname{PredSize})$
+$N_{\operatorname{half}}=N_{\operatorname{half}}(\operatorname{PredSize})$
 
 <div style="height: 32px;"></div>
 
@@ -228,7 +228,7 @@ ggplot(aes(N,Feeding, color=PredSize), data=df) +
 
 $F_\max(\operatorname{small}), F_\max(\operatorname{medium}), F_\max(\operatorname{large})$
 
-$N_\operatorname{half}(\operatorname{small}), N_\operatorname{half}(\operatorname{medium}), N_\operatorname{half}(\operatorname{large})$
+$N_{\operatorname{half}}(\operatorname{small}), N_{\operatorname{half}}(\operatorname{medium}), N_{\operatorname{half}}(\operatorname{large})$
 <div style="height: 32px;"></div>
 
 ```{r}

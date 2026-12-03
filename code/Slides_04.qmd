@@ -173,7 +173,7 @@ $\text{Feeding} = \frac{\textcolor{var(--highlight-high-border)}{\boldsymbol{F_\
 
 $F_\max=\beta_{0}+\beta_{1}\cdot\text{HeadWidth}$
 
-$N_\operatorname{half}$
+$N_{\operatorname{half}}$
 
 <div style="height: 32px;"></div>
 
@@ -237,7 +237,7 @@ p1
 
 $F_\max={\boldsymbol{\textcolor{var(--highlight-high-border)}{\beta_{0}}}}+{\boldsymbol{\textcolor{var(--highlight-high-border)}{\beta_{1}}}}\cdot\text{HeadWidth}$
 
-${\boldsymbol{\textcolor{var(--highlight-high-border)}{{N_\operatorname{half}}}}}$
+${\boldsymbol{\textcolor{var(--highlight-high-border)}{{N_{\operatorname{half}}}}}}$
 
 <div style="height: 32px;"></div>
 
@@ -289,7 +289,7 @@ p1
 
 $F_\max={\boldsymbol{\textcolor{var(--highlight-high-border)}{\beta_{0}}}}+{\boldsymbol{\textcolor{var(--highlight-high-border)}{\beta_{1}}}}\cdot\text{HeadWidth}$
 
-${\boldsymbol{\textcolor{var(--highlight-high-border)}{{N_\operatorname{half}}}}}$
+${\boldsymbol{\textcolor{var(--highlight-high-border)}{{N_{\operatorname{half}}}}}}$
 
 <div style="height: 32px;"></div>
 
